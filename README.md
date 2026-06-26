@@ -331,3 +331,4 @@ New-Item -ItemType Directory -Force outputs\logs
 ---
 
 **Not**: Bu proje derin öğrenme final projesi olarak geliştirilmiştir. Tüm kodlar ve açıklamalar Türkçe olarak hazırlanmıştır.
+"# oylesineprojeler" 
