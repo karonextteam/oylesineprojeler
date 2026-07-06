@@ -1,6 +1,5 @@
 # 3B Nokta Bulutlarında Kusurlu Ürün Tespiti: PointNet Tabanlı Geometrik Anomali Analizi
 
-**Derin Öğrenme Final Projesi - 2026**
 
 ## 1. Proje Amacı
 
@@ -328,7 +327,4 @@ New-Item -ItemType Directory -Force outputs\checkpoints
 New-Item -ItemType Directory -Force outputs\logs
 ```
 
----
 
-**Not**: Bu proje derin öğrenme final projesi olarak geliştirilmiştir. Tüm kodlar ve açıklamalar Türkçe olarak hazırlanmıştır.
-"# oylesineprojeler" 
